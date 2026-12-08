@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Session | OffenX</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #080d20, #172554, #312e81);
+  color: white;
+  padding: 30px 15px;
+}
+.container {
+  max-width: 550px;
+  margin: 30px auto;
+  background: rgba(255,255,255,0.08);
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+h1 {
+  text-align: center;
+  color: #67e8f9;
+}
+p {
+  text-align: center;
+  color: #cbd5e1;
+}
+input, textarea, select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  margin: 10px 0 18px;
+  border-radius: 10px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: white;
+}
+label {
+  font-weight: bold;
+}
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #22d3ee;
+  color: #08111f;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover {
+  background: #67e8f9;
+}
+.back {
+  display: block;
+  text-align: center;
+  color: #67e8f9;
+  margin-top: 20px;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Book Your OffenX Session</h1>
+  <p>Get guidance for your startup, business or project.</p>
+
+  <form action="https://formspree.io/f/mljndzrz"
+        method="POST">
+
+    <input type="hidden" name="_subject"
+           value="New OffenX Session Booking">
+
+    <label>Full Name</label>
+    <input type="text" name="name"
+           placeholder="Enter your name" required>
+
+    <label>Email Address</label>
+    <input type="email" name="email"
+           placeholder="Enter your email" required>
+
+    <label>X Username</label>
+    <input type="text" name="x_username"
+           placeholder="@yourusername">
+
+    <label>Session Topic</label>
+    <select name="topic" required>
+      <option value="">Select a topic</option>
+      <option>Startup Guidance</option>
+      <option>Business Growth</option>
+      <option>AI & Technology</option>
+      <option>Product Market Fit</option>
+      <option>Funding & Investors</option>
+      <option>Other</option>
+    </select>
+
+    <label>Describe Your Problem</label>
+    <textarea name="problem" rows="5"
+              placeholder="Tell us about your problem..."
+              required></textarea>
+
+    <label>Preferred Session Time</label>
+    <input type="text" name="preferred_time"
+           placeholder="Enter your preferred date and time">
+
+    <button type="submit">Submit Booking Request</button>
+
+  </form>
+
+  <a class="back" href="index.html">← Back to OffenX</a>
+</div>
+
+</body>
+</html>

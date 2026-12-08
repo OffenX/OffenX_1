@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OffenX | Startup Advisor</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080c1b;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Premium Background */
+
+body {
+    background:
+    radial-gradient(circle at 15% 15%, #283d8a66, transparent 35%),
+    radial-gradient(circle at 85% 45%, #00c9b755, transparent 35%),
+    linear-gradient(135deg, #080c1b, #10152c);
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #61e8df;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: #61e8df;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    background: linear-gradient(
+        90deg, #61e8df, #8aa3ff
+    );
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #aab5d0;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 25px;
+    background: linear-gradient(
+        90deg, #61e8df, #8aa3ff
+    );
+    color: #071020;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #61e8df55;
+}
+
+/* Founder Image */
+
+.founder {
+    width: 320px;
+    height: 400px;
+    border-radius: 25px;
+    border: 1px solid #ffffff33;
+    overflow: hidden;
+    box-shadow: 0 0 50px #647bff33;
+}
+
+.founder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Services */
+
+.services {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    padding: 30px;
+    background: #ffffff08;
+    border: 1px solid #ffffff20;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #61e8df;
+}
+
+.card h3 {
+    margin: 20px 0;
+}
+
+.card p {
+    color: #aab5d0;
+    line-height: 1.7;
+}
+
+/* About */
+
+.about {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #aab5d0;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Footer */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #aab5d0;
+    border-top: 1px solid #ffffff15;
+}
+
+/* Mobile */
+
+@media(max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .founder {
+        width: 270px;
+        height: 330px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">Offen<span>X</span></div>
+    <a href="booking.html">Book Session ↗</a>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="tag">
+            YOUR STARTUP PROBLEM SOLVING PARTNER
+        </div>
+
+        <h1>
+            Build Smarter.<br>
+            <span>Grow With Clarity.</span>
+        </h1>
+
+        <p>
+            Every founder faces challenges.
+            Bring your startup problems, ideas
+            and questions to OffenX.
+            Let's explore practical solutions together.
+        </p>
+
+        <a href="booking.html" class="btn">
+            Book A Session →
+        </a>
+
+    </div>
+
+    <div class="founder">
+        <img src="subhash.jpeg"
+             alt="OffenX Founder">
+    </div>
+
+</section>
+
+<section class="services">
+
+    <h2>How OffenX Can Help You</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🚀 Startup Strategy</h3>
+            <p>
+                Discuss your startup idea,
+                target customers and business
+                growth strategy.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 AI & Technology</h3>
+            <p>
+                Explore AI tools, product
+                ideas and technology solutions
+                for your business.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💡 Founder Guidance</h3>
+            <p>
+                Discuss startup challenges,
+                decision making and
+                building in public.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about">
+
+    <h2>Meet The Founder</h2>
+
+    <p>
+        Hi, I'm Subhash, an AI and startup builder.
+        Through OffenX, I want to help founders
+        discuss their problems, explore new ideas
+        and find practical ways to move forward.
+    </p>
+
+    <a href="booking.html" class="btn">
+        Let's Discuss Your Startup
+    </a>
+
+</section>
+
+<footer>
+    © 2026 OffenX | Learn. Build. Grow.
+</footer>
+
+</body>
+</html>
